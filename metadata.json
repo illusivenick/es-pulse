@@ -1,0 +1,6 @@
+{
+  "name": "ES Pulse",
+  "description": "S&P 500 E-mini (/ES) futures home screen widget and dark trading terminal showing live price, point change, percentage gain from prior day, and intraday sparkline charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
